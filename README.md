@@ -16,7 +16,7 @@ Based in Chennai, India.
 | Infrastructure as Code | Terraform |
 | Monitoring & Support | Grafana, L2/L3 production support, root-cause analysis |
 | Operating Systems & Scripting | Linux (Ubuntu), Bash |
-| Backend | Node.js, JavaScript, REST APIs, PostgreSQL |
+| Backend | JavaScript, Node.js, REST APIs, PostgreSQL |
 
 ## Featured Projects
 
@@ -31,6 +31,6 @@ Based in Chennai, India.
 
 ## Get in Touch
 
-- LinkedIn: [Add your LinkedIn URL]
-- Email: [Add your email]
+- LinkedIn: [linkedin.com/in/thameem-ali-dev](https://www.linkedin.com/in/thameem-ali-dev)
+- Email: [thameem.ali.dev@gmail.com](mailto:thameem.ali.dev@gmail.com)
 - GitHub: [github.com/thameemali-dev](https://github.com/thameemali-dev)
