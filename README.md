@@ -33,4 +33,4 @@ Based in Chennai, India.
 
 - LinkedIn: [linkedin.com/in/thameem-ali-dev](https://www.linkedin.com/in/thameem-ali-dev)
 - Email: [thameem.ali.dev@gmail.com](mailto:thameem.ali.dev@gmail.com)
-- GitHub: [github.com/thameemali-dev](https://github.com/thameemali-dev)
+- GitHub: [github.com/thameem-ali-dev](https://github.com/thameem-ali-dev)
